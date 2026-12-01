@@ -2,5 +2,6 @@
  "storm_mode": false,
  "notified": {},
  "held_season": null,
- "watch": null
+ "watch": null,
+ "heartbeat": "2026-12"
 }
