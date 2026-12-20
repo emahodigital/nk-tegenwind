@@ -7,5 +7,6 @@
  "reminded": null,
  "opened_sent": null,
  "site_links": [],
- "initialized": true
+ "initialized": true,
+ "site_default": true
 }
